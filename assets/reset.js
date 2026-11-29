@@ -14,7 +14,9 @@
       rules: 'At least 8 characters, with an uppercase letter, a lowercase letter and a digit.', mismatch: 'The two passwords are different.',
       button: 'Save password', saving: 'Saving…',
       done_reset: 'Your password is changed. Open Teatroo and sign in with the new password.',
-      done_verify: 'Your e-mail address is confirmed. You can return to the app.',
+      done_verify: 'Your e-mail address is confirmed. Return to the app and sign in.',
+      err_invalid_verify: 'This link is not valid or was already used. In the app, sign in with your e-mail. If it is not confirmed yet, tap “Send the email again”.',
+      err_expired_verify: 'This link has expired. In the app, sign in with your e-mail and tap “Send the email again”.',
       err_invalid: 'This link is not valid or was already used. Ask for a new link in the app (Sign in, then Forgot password?).',
       err_expired: 'This link has expired. Ask for a new link in the app (Sign in, then Forgot password?).',
       err_network: 'No connection. Check your internet and try again.',
@@ -31,7 +33,9 @@
       mismatch: 'Два пароля не совпадают.',
       button: 'Сохранить пароль', saving: 'Сохраняем…',
       done_reset: 'Пароль изменён. Откройте Teatroo и войдите с новым паролем.',
-      done_verify: 'Ваш e-mail подтверждён. Можно вернуться в приложение.',
+      done_verify: 'Ваш e-mail подтверждён. Вернитесь в приложение и войдите.',
+      err_invalid_verify: 'Ссылка недействительна или уже была использована. Войдите в приложении по e-mail. Если он ещё не подтверждён, нажмите «Отправить письмо ещё раз».',
+      err_expired_verify: 'Срок действия ссылки истёк. Войдите в приложении по e-mail и нажмите «Отправить письмо ещё раз».',
       err_invalid: 'Ссылка недействительна или уже была использована. Запросите новую в приложении (Вход, затем «Забыли пароль?»).',
       err_expired: 'Срок действия ссылки истёк. Запросите новую в приложении (Вход, затем «Забыли пароль?»).',
       err_network: 'Нет соединения. Проверьте интернет и попробуйте ещё раз.',
@@ -45,7 +49,9 @@
       rules: 'Mindestens 8 Zeichen, mit Großbuchstabe, Kleinbuchstabe und Ziffer.', mismatch: 'Die beiden Passwörter sind verschieden.',
       button: 'Passwort speichern', saving: 'Wird gespeichert…',
       done_reset: 'Dein Passwort ist geändert. Öffne Teatroo und melde dich mit dem neuen Passwort an.',
-      done_verify: 'Deine E-Mail-Adresse ist bestätigt. Du kannst zur App zurückkehren.',
+      done_verify: 'Deine E-Mail-Adresse ist bestätigt. Kehre zur App zurück und melde dich an.',
+      err_invalid_verify: 'Dieser Link ist ungültig oder wurde schon benutzt. Melde dich in der App mit deiner E-Mail an. Ist sie noch nicht bestätigt, tippe auf „E-Mail erneut senden“.',
+      err_expired_verify: 'Dieser Link ist abgelaufen. Melde dich in der App mit deiner E-Mail an und tippe auf „E-Mail erneut senden“.',
       err_invalid: 'Dieser Link ist ungültig oder wurde schon benutzt. Fordere in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
       err_expired: 'Dieser Link ist abgelaufen. Fordere in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
       err_network: 'Keine Verbindung. Prüfe dein Internet und versuche es noch einmal.',
@@ -59,7 +65,9 @@
       rules: 'Au moins 8 caractères, avec une majuscule, une minuscule et un chiffre.', mismatch: 'Les deux mots de passe sont différents.',
       button: 'Enregistrer le mot de passe', saving: 'Enregistrement…',
       done_reset: 'Votre mot de passe est modifié. Ouvrez Teatroo et connectez-vous avec le nouveau mot de passe.',
-      done_verify: 'Votre adresse e-mail est confirmée. Vous pouvez revenir à l’application.',
+      done_verify: 'Votre adresse e-mail est confirmée. Revenez à l’application et connectez-vous.',
+      err_invalid_verify: 'Ce lien n’est pas valide ou a déjà été utilisé. Dans l’application, connectez-vous avec votre e-mail. S’il n’est pas encore confirmé, touchez « Renvoyer l’e-mail ».',
+      err_expired_verify: 'Ce lien a expiré. Dans l’application, connectez-vous avec votre e-mail et touchez « Renvoyer l’e-mail ».',
       err_invalid: 'Ce lien n’est pas valide ou a déjà été utilisé. Demandez-en un nouveau dans l’application (Connexion, puis Mot de passe oublié ?).',
       err_expired: 'Ce lien a expiré. Demandez-en un nouveau dans l’application (Connexion, puis Mot de passe oublié ?).',
       err_network: 'Pas de connexion. Vérifiez votre internet et réessayez.',
@@ -73,7 +81,9 @@
       rules: 'Al menos 8 caracteres, con mayúscula, minúscula y un número.', mismatch: 'Las dos contraseñas son distintas.',
       button: 'Guardar contraseña', saving: 'Guardando…',
       done_reset: 'Tu contraseña ha cambiado. Abre Teatroo e inicia sesión con la nueva contraseña.',
-      done_verify: 'Tu dirección de e-mail está confirmada. Puedes volver a la app.',
+      done_verify: 'Tu dirección de e-mail está confirmada. Vuelve a la app e inicia sesión.',
+      err_invalid_verify: 'Este enlace no es válido o ya se ha usado. En la app, inicia sesión con tu correo. Si aún no está confirmado, pulsa «Enviar el correo otra vez».',
+      err_expired_verify: 'Este enlace ha caducado. En la app, inicia sesión con tu correo y pulsa «Enviar el correo otra vez».',
       err_invalid: 'Este enlace no es válido o ya se ha usado. Pide uno nuevo en la app (Iniciar sesión y luego ¿Olvidaste la contraseña?).',
       err_expired: 'Este enlace ha caducado. Pide uno nuevo en la app (Iniciar sesión y luego ¿Olvidaste la contraseña?).',
       err_network: 'Sin conexión. Revisa tu internet e inténtalo de nuevo.',
@@ -87,7 +97,9 @@
       rules: 'Almeno 8 caratteri, con maiuscola, minuscola e un numero.', mismatch: 'Le due password sono diverse.',
       button: 'Salva la password', saving: 'Salvataggio…',
       done_reset: 'La tua password è cambiata. Apri Teatroo e accedi con la nuova password.',
-      done_verify: 'Il tuo indirizzo e-mail è confermato. Puoi tornare all’app.',
+      done_verify: 'Il tuo indirizzo e-mail è confermato. Torna all’app e accedi.',
+      err_invalid_verify: 'Questo link non è valido o è già stato usato. Nell’app, accedi con la tua email. Se non è ancora confermata, tocca “Invia di nuovo l’email”.',
+      err_expired_verify: 'Questo link è scaduto. Nell’app, accedi con la tua email e tocca “Invia di nuovo l’email”.',
       err_invalid: 'Questo link non è valido o è già stato usato. Chiedine uno nuovo nell’app (Accedi, poi Password dimenticata?).',
       err_expired: 'Questo link è scaduto. Chiedine uno nuovo nell’app (Accedi, poi Password dimenticata?).',
       err_network: 'Nessuna connessione. Controlla internet e riprova.',
@@ -139,6 +151,11 @@
     }
   }
 
+  /** A confirmation link that does not work has its own advice: the password has nothing to do with it. */
+  function verifyKey(key) {
+    return key === 'err_invalid' || key === 'err_expired' ? key + '_verify' : key;
+  }
+
   /** One call to our service: POST api + path with a JSON body; resolves with the answer, rejects with {code: 'invalid' | ...}. */
   function post(fetchFn, api, path, body) {
     return fetchFn(String(api).replace(/\/+$/, '') + path, {
@@ -174,13 +191,13 @@
     say(t.loading);
 
     if (!reset && !verify) return showError('err_unsupported');
-    if (!params.oobCode) return showError('err_invalid');
+    if (!params.oobCode) return showError(verify ? verifyKey('err_invalid') : 'err_invalid');
     if (!env.api) return showError('err_other');   // the address of the service is not set yet (site_settings.json)
 
     if (verify) {
       return post(env.fetch, env.api, '/v1/verify-email', { oobCode: params.oobCode }).then(function () {
         say(t.done_verify);
-      }, function (e) { showError(errorKey(e && e.code)); });
+      }, function (e) { showError(verifyKey(errorKey(e && e.code))); });
     }
 
     return post(env.fetch, env.api, '/v1/check', { oobCode: params.oobCode }).then(function (info) {
