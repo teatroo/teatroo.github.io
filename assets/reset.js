@@ -12,7 +12,7 @@
       kicker: 'Your account', title_reset: 'New password', title_verify: 'Confirm e-mail', loading: 'Checking your link…',
       for_account: 'Create a new password for %s. It is not your e-mail password.', l1: 'New password', l2: 'Repeat the password',
       rules: 'At least 8 characters, with an uppercase letter, a lowercase letter and a digit.', mismatch: 'The two passwords are different.',
-      button: 'Save password', saving: 'Saving…',
+      button: 'Save password', saving: 'Saving…', pw_show: 'Show password', pw_hide: 'Hide password',
       done_reset: 'Your password is changed. Open Teatroo and sign in with the new password.',
       done_verify: 'Your e-mail address is confirmed. Return to the app and sign in.',
       err_invalid_verify: 'This link is not valid or was already used. In the app, sign in with your e-mail. If it is not confirmed yet, tap “Send the email again”.',
@@ -31,7 +31,7 @@
       l1: 'Новый пароль', l2: 'Повторите пароль',
       rules: 'Не меньше 8 символов, с заглавной буквой, строчной буквой и цифрой.',
       mismatch: 'Два пароля не совпадают.',
-      button: 'Сохранить пароль', saving: 'Сохраняем…',
+      button: 'Сохранить пароль', saving: 'Сохраняем…', pw_show: 'Показать пароль', pw_hide: 'Скрыть пароль',
       done_reset: 'Пароль изменён. Откройте Teatroo и войдите с новым паролем.',
       done_verify: 'Ваш e-mail подтверждён. Вернитесь в приложение и войдите.',
       err_invalid_verify: 'Ссылка недействительна или уже была использована. Войдите в приложении по e-mail. Если он ещё не подтверждён, нажмите «Отправить письмо ещё раз».',
@@ -47,7 +47,7 @@
       kicker: 'Dein Konto', title_reset: 'Neues Passwort', title_verify: 'E-Mail bestätigen', loading: 'Dein Link wird geprüft…',
       for_account: 'Lege ein neues Passwort für Teatroo fest (%s). Es ist nicht das Passwort deines E-Mail-Kontos.', l1: 'Neues Passwort', l2: 'Passwort wiederholen',
       rules: 'Mindestens 8 Zeichen, mit Großbuchstabe, Kleinbuchstabe und Ziffer.', mismatch: 'Die beiden Passwörter sind verschieden.',
-      button: 'Passwort speichern', saving: 'Wird gespeichert…',
+      button: 'Passwort speichern', saving: 'Wird gespeichert…', pw_show: 'Passwort anzeigen', pw_hide: 'Passwort verbergen',
       done_reset: 'Dein Passwort ist geändert. Öffne Teatroo und melde dich mit dem neuen Passwort an.',
       done_verify: 'Deine E-Mail-Adresse ist bestätigt. Kehre zur App zurück und melde dich an.',
       err_invalid_verify: 'Dieser Link ist ungültig oder wurde schon benutzt. Melde dich in der App mit deiner E-Mail an. Ist sie noch nicht bestätigt, tippe auf „E-Mail erneut senden“.',
@@ -63,7 +63,7 @@
       kicker: 'Votre compte', title_reset: 'Nouveau mot de passe', title_verify: 'Confirmer l’e-mail', loading: 'Vérification de votre lien…',
       for_account: 'Créez un nouveau mot de passe pour Teatroo (%s). Ce n’est pas le mot de passe de votre messagerie.', l1: 'Nouveau mot de passe', l2: 'Répétez le mot de passe',
       rules: 'Au moins 8 caractères, avec une majuscule, une minuscule et un chiffre.', mismatch: 'Les deux mots de passe sont différents.',
-      button: 'Enregistrer le mot de passe', saving: 'Enregistrement…',
+      button: 'Enregistrer le mot de passe', saving: 'Enregistrement…', pw_show: 'Afficher le mot de passe', pw_hide: 'Masquer le mot de passe',
       done_reset: 'Votre mot de passe est modifié. Ouvrez Teatroo et connectez-vous avec le nouveau mot de passe.',
       done_verify: 'Votre adresse e-mail est confirmée. Revenez à l’application et connectez-vous.',
       err_invalid_verify: 'Ce lien n’est pas valide ou a déjà été utilisé. Dans l’application, connectez-vous avec votre e-mail. S’il n’est pas encore confirmé, touchez « Renvoyer l’e-mail ».',
@@ -79,7 +79,7 @@
       kicker: 'Tu cuenta', title_reset: 'Nueva contraseña', title_verify: 'Confirmar el e-mail', loading: 'Comprobando tu enlace…',
       for_account: 'Crea una nueva contraseña para Teatroo (%s). No es la contraseña de tu correo.', l1: 'Nueva contraseña', l2: 'Repite la contraseña',
       rules: 'Al menos 8 caracteres, con mayúscula, minúscula y un número.', mismatch: 'Las dos contraseñas son distintas.',
-      button: 'Guardar contraseña', saving: 'Guardando…',
+      button: 'Guardar contraseña', saving: 'Guardando…', pw_show: 'Mostrar contraseña', pw_hide: 'Ocultar contraseña',
       done_reset: 'Tu contraseña ha cambiado. Abre Teatroo e inicia sesión con la nueva contraseña.',
       done_verify: 'Tu dirección de e-mail está confirmada. Vuelve a la app e inicia sesión.',
       err_invalid_verify: 'Este enlace no es válido o ya se ha usado. En la app, inicia sesión con tu correo. Si aún no está confirmado, pulsa «Enviar el correo otra vez».',
@@ -95,7 +95,7 @@
       kicker: 'Il tuo account', title_reset: 'Nuova password', title_verify: 'Conferma l’e-mail', loading: 'Controllo del tuo link…',
       for_account: 'Crea una nuova password per Teatroo (%s). Non è la password della tua posta.', l1: 'Nuova password', l2: 'Ripeti la password',
       rules: 'Almeno 8 caratteri, con maiuscola, minuscola e un numero.', mismatch: 'Le due password sono diverse.',
-      button: 'Salva la password', saving: 'Salvataggio…',
+      button: 'Salva la password', saving: 'Salvataggio…', pw_show: 'Mostra password', pw_hide: 'Nascondi password',
       done_reset: 'La tua password è cambiata. Apri Teatroo e accedi con la nuova password.',
       done_verify: 'Il tuo indirizzo e-mail è confermato. Torna all’app e accedi.',
       err_invalid_verify: 'Questo link non è valido o è già stato usato. Nell’app, accedi con la tua email. Se non è ancora confermata, tocca “Invia di nuovo l’email”.',
@@ -169,6 +169,19 @@
     }, function () { throw { code: 'network' }; });
   }
 
+  /** The eye of a password field: shows or hides what is typed; its spoken name follows the state. */
+  function wireEye(doc, t, id) {
+    var input = doc.getElementById(id), eye = doc.getElementById(id + '-eye');
+    if (!input || !eye) return;
+    function set(shown) {
+      input.type = shown ? 'text' : 'password';
+      eye.setAttribute('aria-pressed', shown ? 'true' : 'false');
+      eye.setAttribute('aria-label', shown ? t.pw_hide : t.pw_show);
+    }
+    set(false);
+    eye.onclick = function () { set(input.type === 'password'); };
+  }
+
   /** env: search, languages, fetch, clearUrl(), document, api (the address of our service). Everything the page needs comes in here, so the logic can be tested. */
   function start(env) {
     var doc = env.document;
@@ -188,6 +201,7 @@
     el('r-title').textContent = title;
     doc.title = title + ': Teatroo';
     el('r-l1').textContent = t.l1; el('r-l2').textContent = t.l2; el('r-rules').textContent = t.rules; el('r-btn').textContent = t.button;
+    wireEye(doc, t, 'r-pw'); wireEye(doc, t, 'r-pw2');
     say(t.loading);
 
     if (!reset && !verify) return showError('err_unsupported');
