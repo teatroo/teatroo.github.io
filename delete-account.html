@@ -5,27 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete account: Teatroo</title>
 <meta name="description" content="How to delete your Teatroo account and data.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="https://teatroo.app/delete-account.html">
+<meta property="og:site_name" content="Teatroo">
 <meta property="og:title" content="Delete account: Teatroo">
 <meta property="og:description" content="How to delete your Teatroo account and data.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/logo-360.png">
+<meta property="og:url" content="https://teatroo.app/delete-account.html">
+<meta property="og:image" content="https://teatroo.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/notoserif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/notoserif-bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var t=null;try{t=localStorage.getItem('teatroo-theme')}catch(e){}if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',t)})();</script>
+<script>(function(){var d=document.documentElement,t=null,l=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||'en'];for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){l=c;break}}}d.setAttribute('data-ui-lang',l);d.classList.add('js');if(l!=='en'&&!d.hasAttribute('data-lang-off')){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="40" height="40" alt="">TEATROO</a>
-<nav class="nav" aria-label="Main"><a href="index.html#features">Features</a><a href="faq.html">FAQ</a></nav>
-<div class="tools"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><span class="on">English</span></li><li><span class="soon">Deutsch (soon)</span></li><li><span class="soon">Español (soon)</span></li><li><span class="soon">Français (soon)</span></li><li><span class="soon">Italiano (soon)</span></li><li><span class="soon">Русский (soon)</span></li></ul></div><button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<nav class="nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" data-i18n="nav.faq">FAQ</a></nav>
+<div class="tools">
+<div class="lang-switch"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+<button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme" data-i18n-attr="data-to-light:ui.toLight;data-to-dark:ui.toDark"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div>
 </div></header>
 <main id="main">
-<div class="page"><div class="wrap"><p class="kicker">Your data</p><h1>Delete account</h1><p class="meta">Last updated: 22 December 2026</p><div class="doc">
+<div class="page" lang="en"><div class="wrap"><p class="kicker">Your data</p><h1>Delete account</h1><p class="meta">Last updated: 22 December 2026</p><div class="doc">
 <p>You can delete your Teatroo account and the data linked to it at any time.</p>
 <h2>In the app</h2>
 <ol><li>Open the <strong>Profile</strong> tab.</li><li>Open <strong>Account</strong>.</li><li>Tap <strong>Delete account</strong> and confirm.</li></ol>
@@ -42,11 +51,14 @@
 </div></div></div>
 </main>
 <footer class="foot"><div class="wrap">
-<div class="foot-brand"><a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; 2026 NJ Labs &middot; Teatroo</p><div class="tools"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><span class="on">English</span></li><li><span class="soon">Deutsch (soon)</span></li><li><span class="soon">Español (soon)</span></li><li><span class="soon">Français (soon)</span></li><li><span class="soon">Italiano (soon)</span></li><li><span class="soon">Русский (soon)</span></li></ul></div><button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div>
-<nav class="foot-cols" aria-label="Footer">
-<div><h3>Product</h3><a href="index.html#features">Features</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
-<div><h3>Legal</h3><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="licenses.html">Open-source licences</a><a href="delete-account.html">Delete account</a></div>
-<div><h3>Download</h3><span class="foot-soon">Android (Google Play)<small>Coming soon</small></span><span class="foot-soon">iOS (App Store)<small>Coming soon</small></span></div>
+<div class="foot-brand"><a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; <span data-year>2026</span> NJ Labs &middot; Less noise. More use.</p>
+<div class="tools">
+<div class="lang-switch up"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+</div></div>
+<nav class="foot-cols" aria-label="Footer" data-i18n-attr="aria-label:foot.nav">
+<div><h3 data-i18n="foot.product">Product</h3><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" data-i18n="nav.faq">FAQ</a><a href="contact.html" data-i18n="foot.contact">Contact</a></div>
+<div><h3 data-i18n="foot.legal">Legal</h3><a href="privacy.html" data-i18n="foot.privacy">Privacy Policy</a><a href="terms.html" data-i18n="foot.terms">Terms of Service</a><a href="licenses.html" data-i18n="foot.licenses">Open-source licences</a><a href="delete-account.html" data-i18n="foot.delete">Delete account</a></div>
+<div><h3 data-i18n="foot.download">Download</h3><span class="foot-soon">Android (Google Play)<small data-i18n="soon">Coming soon</small></span><span class="foot-soon">iOS (App Store)<small data-i18n="soon">Coming soon</small></span></div>
 </nav>
 </div></footer>
 <script src="assets/site.js"></script>

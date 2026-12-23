@@ -5,44 +5,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAQ: Teatroo</title>
 <meta name="description" content="Frequently asked questions about Teatroo: offline use, ads and deleting your account.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="https://teatroo.app/faq.html">
+<meta property="og:site_name" content="Teatroo">
 <meta property="og:title" content="FAQ: Teatroo">
 <meta property="og:description" content="Frequently asked questions about Teatroo: offline use, ads and deleting your account.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/logo-360.png">
+<meta property="og:url" content="https://teatroo.app/faq.html">
+<meta property="og:image" content="https://teatroo.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/notoserif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/notoserif-bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var t=null;try{t=localStorage.getItem('teatroo-theme')}catch(e){}if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',t)})();</script>
+<script>(function(){var d=document.documentElement,t=null,l=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||'en'];for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){l=c;break}}}d.setAttribute('data-ui-lang',l);d.classList.add('js');if(l!=='en'&&!d.hasAttribute('data-lang-off')){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+<body data-page="faq">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="40" height="40" alt="">TEATROO</a>
-<nav class="nav" aria-label="Main"><a href="index.html#features">Features</a><a href="faq.html" aria-current="page">FAQ</a></nav>
-<div class="tools"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><span class="on">English</span></li><li><span class="soon">Deutsch (soon)</span></li><li><span class="soon">Español (soon)</span></li><li><span class="soon">Français (soon)</span></li><li><span class="soon">Italiano (soon)</span></li><li><span class="soon">Русский (soon)</span></li></ul></div><button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
+<nav class="nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" aria-current="page" data-i18n="nav.faq">FAQ</a></nav>
+<div class="tools">
+<div class="lang-switch"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+<button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme" data-i18n-attr="data-to-light:ui.toLight;data-to-dark:ui.toDark"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div>
 </div></header>
 <main id="main">
-<div class="page"><div class="wrap"><p class="kicker">Support</p><h1>Frequently asked questions</h1><div class="doc" style="margin-top:34px;max-width:46em">
-<details open><summary>Is Teatroo free?</summary><div class="ans">Yes.</div></details>
-<details open><summary>Do I need internet to use the app?</summary><div class="ans">No. Teatroo is offline-first: your records in Collection work without any connection. Live needs internet to load new performances.</div></details>
-<details><summary>How do I log a performance?</summary><div class="ans">Tap the &ldquo;+&rdquo; icon to add a performance, give it a rating, write notes and place it in your ratings or your watchlist.</div></details>
-<details><summary>How do I find performances near me?</summary><div class="ans">Set your city, or let Teatroo find it from your approximate location if you allow it. Live shows opera, ballet and theatre performances in your city and the area around it.</div></details>
-<details><summary>Which countries and languages does Teatroo support?</summary><div class="ans">Teatroo covers Europe. The app is available in English, German, Spanish, French, Italian and Russian.</div></details>
-<details><summary>Are my ratings and notes kept when I change my phone?</summary><div class="ans">Yes, if you are signed in to an account: your ratings, notes, watchlist and home city are synchronised with Teatroo&rsquo;s own cloud database in the EU, and come back when you sign in on the new phone. Without an account (as a guest) they stay on your phone only. Deleting your account erases them from the cloud too.</div></details>
-<details><summary>How do I delete my account?</summary><div class="ans">Open Profile, then Account, then Delete account. Your data leaves your phone at once; the account is closed for 30 days (sign in again in that time and the deletion is cancelled) and then erased for good. You can also use the <a href="delete-account.html">Delete account</a> page on this site.</div></details>
-<details><summary>Does Teatroo show ads?</summary><div class="ans">No. Teatroo shows no ads. Anonymous usage statistics are optional: you choose at the first start and can change it in Profile at any time.</div></details>
-<details><summary>How do I contact you?</summary><div class="ans">Write to <a href="mailto:contact@teatroo.app">contact@teatroo.app</a>. We answer within a few days.</div></details>
+<div class="page"><div class="wrap"><p class="kicker" data-i18n="faqpage.kicker">Support</p><h1 data-i18n="faqpage.title">Frequently asked questions</h1><div class="doc faq-list">
+<details open><summary><span data-i18n="q.free">Is Teatroo free?</span></summary><div class="ans"><p data-i18n="a.free">Yes. Teatroo is completely free to use, with no ads and no subscriptions — including Live radar across 38 countries, Watchlist, personal ratings, notes, and optional cloud sync.</p></div></details>
+<details open><summary><span data-i18n="q.internet">Do I need internet to use the app?</span></summary><div class="ans"><p data-i18n="a.internet">No. Teatroo is offline-first: your records in Collection work without any connection. Live needs internet to load new performances.</p></div></details>
+<details><summary><span data-i18n="q.log">How do I log a performance?</span></summary><div class="ans"><p data-i18n="a.log">Type the title, author or composer into the search box in Collection and open the work. Then rate it, write your notes or add it to your Watchlist.</p></div></details>
+<details><summary><span data-i18n="q.near">How do I find performances near me?</span></summary><div class="ans"><p data-i18n="a.near">Set your city, or let Teatroo find it from your approximate location if you allow it. Live shows opera, ballet and theatre performances in your city and the area around it.</p></div></details>
+<details><summary><span data-i18n="q.countries">Which countries and languages does Teatroo support?</span></summary><div class="ans"><p data-i18n="a.countries">Teatroo covers Europe. Live listings work in 38 countries. The app is available in English, German, Spanish, French, Italian and Russian.</p></div></details>
+<details><summary><span data-i18n="q.sync">Are my ratings and notes kept when I change my phone?</span></summary><div class="ans"><p data-i18n="a.sync">Yes, if you are signed in to an account: your ratings, notes, watchlist and home city are synchronised with Teatroo’s own cloud database in the EU, and come back when you sign in on the new phone. Without an account (as a guest) they stay on your phone only. Deleting your account erases them from the cloud too.</p></div></details>
+<details><summary><span data-i18n="q.delete">How do I delete my account?</span></summary><div class="ans"><p data-i18n="a.delete">Open Profile, then Account, then Delete account. Your data leaves your phone at once; the account is closed for 30 days (sign in again in that time and the deletion is cancelled) and then erased for good. You can also use the <a href="delete-account.html">Delete account</a> page on this site.</p></div></details>
+<details><summary><span data-i18n="q.ads">Does Teatroo show ads?</span></summary><div class="ans"><p data-i18n="a.ads">No. Teatroo shows no ads. Anonymous usage statistics are optional: you choose at the first start and can change it in Profile at any time.</p></div></details>
+<details><summary><span data-i18n="q.contact">How do I contact you?</span></summary><div class="ans"><p data-i18n="a.contact">Write to <a href="mailto:contact@teatroo.app">contact@teatroo.app</a>. We answer within a few days.</p></div></details>
 </div></div></div>
 </main>
 <footer class="foot"><div class="wrap">
-<div class="foot-brand"><a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; 2026 NJ Labs &middot; Teatroo</p><div class="tools"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><span class="on">English</span></li><li><span class="soon">Deutsch (soon)</span></li><li><span class="soon">Español (soon)</span></li><li><span class="soon">Français (soon)</span></li><li><span class="soon">Italiano (soon)</span></li><li><span class="soon">Русский (soon)</span></li></ul></div><button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div>
-<nav class="foot-cols" aria-label="Footer">
-<div><h3>Product</h3><a href="index.html#features">Features</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
-<div><h3>Legal</h3><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="licenses.html">Open-source licences</a><a href="delete-account.html">Delete account</a></div>
-<div><h3>Download</h3><span class="foot-soon">Android (Google Play)<small>Coming soon</small></span><span class="foot-soon">iOS (App Store)<small>Coming soon</small></span></div>
+<div class="foot-brand"><a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; <span data-year>2026</span> NJ Labs &middot; Less noise. More use.</p>
+<div class="tools">
+<div class="lang-switch up"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+</div></div>
+<nav class="foot-cols" aria-label="Footer" data-i18n-attr="aria-label:foot.nav">
+<div><h3 data-i18n="foot.product">Product</h3><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" data-i18n="nav.faq">FAQ</a><a href="contact.html" data-i18n="foot.contact">Contact</a></div>
+<div><h3 data-i18n="foot.legal">Legal</h3><a href="privacy.html" data-i18n="foot.privacy">Privacy Policy</a><a href="terms.html" data-i18n="foot.terms">Terms of Service</a><a href="licenses.html" data-i18n="foot.licenses">Open-source licences</a><a href="delete-account.html" data-i18n="foot.delete">Delete account</a></div>
+<div><h3 data-i18n="foot.download">Download</h3><span class="foot-soon">Android (Google Play)<small data-i18n="soon">Coming soon</small></span><span class="foot-soon">iOS (App Store)<small data-i18n="soon">Coming soon</small></span></div>
 </nav>
 </div></footer>
 <script src="assets/site.js"></script>
