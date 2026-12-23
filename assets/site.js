@@ -1,11 +1,20 @@
-/* Theme (dark/light), language (six) and the footer year. No cookies, no tracking: both choices are kept in localStorage only.
-   English is the text of the pages themselves; the other languages are the generated files assets/i18n/<lang>.js. */
+/* Theme (dark/light), language and the footer year. No cookies, no tracking: the choices stay in the browser (localStorage; sessionStorage only
+   remembers the language of the last page seen, for the pages that have one address).
+   The home page and the FAQ have a static page per language (/, /de/, ... and /faq.html, /de/faq/, ...): the address says the language and a choice
+   in the menu goes to the other address. The contact and legal pages have one address and are translated here, from the generated files
+   assets/i18n/<lang>.js. Where a visitor of the English address is sent on to is decided by the inline script in the head. */
 (function () {
   var root = document.documentElement;
   var LANGS = ['en', 'de', 'it', 'es', 'fr', 'ru'];
+  /* the build's ?v= of this script, given on to the dictionaries (tools/site/build_site.py) */
+  var version = ((document.currentScript && document.currentScript.src) || '').split('?')[1];
+  var route = root.getAttribute('data-route');   // null: one address; '' (home) or 'faq/': an address per language
+  var translated = route === null && !root.hasAttribute('data-lang-off');   // the password page speaks for itself (assets/reset.js)
 
   function all(selector) { return Array.prototype.slice.call(document.querySelectorAll(selector)); }
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+  function remember(lang) { try { sessionStorage.setItem('teatroo-url-lang', lang); } catch (e) {} }
+  function address(lang, page) { return lang === 'en' ? (page ? '/faq.html' : '/') : '/' + lang + '/' + page; }
 
   /* theme */
   function labelTheme() {
@@ -21,15 +30,17 @@
     });
   });
 
-  /* language: the password page speaks for itself (assets/reset.js), everything else follows the choice */
-  var translated = !root.hasAttribute('data-lang-off');
+  /* pages with one address: the links to the home page and the FAQ follow the language shown */
+  function relink(lang) {
+    all('a[href]').forEach(function (a) {
+      if (a.teatrooHref === undefined) a.teatrooHref = a.getAttribute('href');
+      var m = /^\/(faq\.html)?(#.*)?$/.exec(a.teatrooHref);
+      if (m) a.setAttribute('href', address(lang, m[1] ? 'faq/' : '') + (m[2] || ''));
+    });
+  }
+
   var wanted = 'en';
   var englishHead = null;
-
-  function head() {
-    var meta = document.querySelector('meta[name="description"]');
-    return { title: document.title, desc: meta ? meta.getAttribute('content') : '', meta: meta };
-  }
 
   function apply(lang, words) {
     function pick(key, fallback) { return words && words[key] !== undefined ? words[key] : fallback; }
@@ -47,16 +58,18 @@
     });
     var page = document.body.getAttribute('data-page');
     if (page) {
-      var now = head();
-      if (!englishHead) englishHead = { title: now.title, desc: now.desc };
+      var meta = document.querySelector('meta[name="description"]');
+      if (!englishHead) englishHead = { title: document.title, desc: meta ? meta.getAttribute('content') : '' };
       document.title = pick('meta.' + page + '.title', englishHead.title);
-      if (now.meta) now.meta.setAttribute('content', pick('meta.' + page + '.desc', englishHead.desc));
+      if (meta) meta.setAttribute('content', pick('meta.' + page + '.desc', englishHead.desc));
     }
     root.lang = lang;
     all('[data-lang-code]').forEach(function (el) { el.textContent = lang.toUpperCase(); });
+    all('[data-lang-flag] use').forEach(function (el) { el.setAttribute('href', '#flag-' + lang); });
     all('[data-lang]').forEach(function (b) {
       if (b.getAttribute('data-lang') === lang) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
     });
+    relink(lang);
     labelTheme();
     root.classList.remove('i18n-wait');
   }
@@ -66,12 +79,13 @@
     var have = window.TEATROO_I18N && window.TEATROO_I18N[lang];
     if (lang === 'en' || have) return apply(lang, lang === 'en' ? null : have);
     var script = document.createElement('script');
-    script.src = 'assets/i18n/' + lang + '.js';
+    script.src = '/assets/i18n/' + lang + '.js' + (version ? '?' + version : '');
     script.onload = function () { if (wanted === lang) apply(lang, window.TEATROO_I18N && window.TEATROO_I18N[lang]); };
     script.onerror = function () { if (wanted === lang) apply('en', null); };
     document.head.appendChild(script);
   }
 
+  if (route !== null) remember(root.lang);
   if (translated) {
     var first = root.getAttribute('data-ui-lang');
     show(LANGS.indexOf(first) >= 0 ? first : 'en');
@@ -96,7 +110,9 @@
     b.addEventListener('click', function () {
       var lang = b.getAttribute('data-lang');
       store('teatroo-lang', lang);
-      show(lang);
+      remember(lang);
+      if (route !== null) { if (lang !== root.lang) location.assign(address(lang, route) + location.hash); }
+      else if (translated) show(lang);
     });
   });
   document.addEventListener('click', closeMenus);

@@ -12,24 +12,33 @@
 <meta property="og:description" content="Open-source software and open data used in the Teatroo app, and their licences.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://teatroo.app/licenses.html">
+<meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://teatroo.app/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/notoserif-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="assets/fonts/notoserif-bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
-<script>(function(){var d=document.documentElement,t=null,l=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||'en'];for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){l=c;break}}}d.setAttribute('data-ui-lang',l);d.classList.add('js');if(l!=='en'&&!d.hasAttribute('data-lang-off')){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/notoserif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/notoserif-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=79079657">
+<script>(function(){var d=document.documentElement,t=null,l=null,s=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang');s=sessionStorage.getItem('teatroo-url-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');d.classList.add('js');if(L.indexOf(l)<0){l=null;var n=navigator.languages||[navigator.language||'en'];var b='en';for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){b=c;break}}}var w=l||b;var r=d.getAttribute('data-route');if(r!==null){if(d.lang==='en'&&w!=='en')location.replace('/'+w+'/'+r+location.search+location.hash);return}if(d.hasAttribute('data-lang-off'))return;if(L.indexOf(s)>=0)w=s;d.setAttribute('data-ui-lang',w);if(w!=='en'){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
 </head>
 <body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+<symbol id="flag-en" viewBox="0 0 60 40"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path fill="#c8102e" d="M0 0l30 20-1.48 2.22L-1.48 2.22zM30 20l30 20 1.48-2.22-30-20zM30 20L60 0l-1.48-2.22-30 20zM0 40l30-20 1.48 2.22-30 20z"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></symbol>
+<symbol id="flag-de" viewBox="0 0 60 40"><path fill="#000" d="M0 0h60v40H0z"/><path fill="#d00" d="M0 13.33h60V40H0z"/><path fill="#ffce00" d="M0 26.67h60V40H0z"/></symbol>
+<symbol id="flag-it" viewBox="0 0 60 40"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></symbol>
+<symbol id="flag-es" viewBox="0 0 60 40"><path fill="#aa151b" d="M0 0h60v40H0z"/><path fill="#f1bf00" d="M0 10h60v20H0z"/></symbol>
+<symbol id="flag-fr" viewBox="0 0 60 40"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></symbol>
+<symbol id="flag-ru" viewBox="0 0 60 40"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0039a6" d="M0 13.33h60V40H0z"/><path fill="#d52b1e" d="M0 26.67h60V40H0z"/></symbol>
+</svg>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="40" height="40" alt="">TEATROO</a>
-<nav class="nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" data-i18n="nav.faq">FAQ</a></nav>
+<a class="brand" href="/"><img src="/assets/img/logo-96.png" width="40" height="40" alt="">TEATROO</a>
+<nav class="nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a href="/#features" data-i18n="nav.features">Features</a><a href="/#stages" data-i18n="nav.stages">Stages</a><a href="/faq.html" data-i18n="nav.faq">FAQ</a></nav>
 <div class="tools">
-<div class="lang-switch"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+<div class="lang-switch"><button class="btn-lang" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg class="flag" aria-hidden="true" data-lang-flag><use href="#flag-en"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en" aria-current="true"><svg class="flag" aria-hidden="true"><use href="#flag-en"/></svg>English</button></li><li><button type="button" data-lang="de" lang="de"><svg class="flag" aria-hidden="true"><use href="#flag-de"/></svg>Deutsch</button></li><li><button type="button" data-lang="it" lang="it"><svg class="flag" aria-hidden="true"><use href="#flag-it"/></svg>Italiano</button></li><li><button type="button" data-lang="es" lang="es"><svg class="flag" aria-hidden="true"><use href="#flag-es"/></svg>Español</button></li><li><button type="button" data-lang="fr" lang="fr"><svg class="flag" aria-hidden="true"><use href="#flag-fr"/></svg>Français</button></li><li><button type="button" data-lang="ru" lang="ru"><svg class="flag" aria-hidden="true"><use href="#flag-ru"/></svg>Русский</button></li></ul></div></div>
 <button class="btn-icon" type="button" data-theme-toggle aria-label="Switch theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme" data-i18n-attr="data-to-light:ui.toLight;data-to-dark:ui.toDark"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 </div>
 </div></header>
@@ -50,16 +59,14 @@
 </div></div></div>
 </main>
 <footer class="foot"><div class="wrap">
-<div class="foot-brand"><a class="brand" href="index.html"><img src="assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; <span data-year>2026</span> NJ Labs &middot; Less noise. More use.</p>
-<div class="tools">
-<div class="lang-switch up"><button class="btn-icon" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-label="Language" data-i18n-attr="aria-label:ui.language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-lang-code>EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><div class="lang-menu" hidden><ul><li><button type="button" data-lang="en" lang="en">English</button></li><li><button type="button" data-lang="de" lang="de">Deutsch</button></li><li><button type="button" data-lang="it" lang="it">Italiano</button></li><li><button type="button" data-lang="es" lang="es">Español</button></li><li><button type="button" data-lang="fr" lang="fr">Français</button></li><li><button type="button" data-lang="ru" lang="ru">Русский</button></li></ul></div></div>
+<div class="foot-brand"><a class="brand" href="/"><img src="/assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; <span data-year>2026</span> NJ Labs &middot; Less noise. More use.</p>
 </div></div>
 <nav class="foot-cols" aria-label="Footer" data-i18n-attr="aria-label:foot.nav">
-<div><h3 data-i18n="foot.product">Product</h3><a href="index.html#features" data-i18n="nav.features">Features</a><a href="index.html#stages" data-i18n="nav.stages">Stages</a><a href="faq.html" data-i18n="nav.faq">FAQ</a><a href="contact.html" data-i18n="foot.contact">Contact</a></div>
-<div><h3 data-i18n="foot.legal">Legal</h3><a href="privacy.html" data-i18n="foot.privacy">Privacy Policy</a><a href="terms.html" data-i18n="foot.terms">Terms of Service</a><a href="licenses.html" data-i18n="foot.licenses">Open-source licences</a><a href="delete-account.html" data-i18n="foot.delete">Delete account</a></div>
+<div><h3 data-i18n="foot.product">Product</h3><a href="/#features" data-i18n="nav.features">Features</a><a href="/#stages" data-i18n="nav.stages">Stages</a><a href="/faq.html" data-i18n="nav.faq">FAQ</a><a href="/contact.html" data-i18n="foot.contact">Contact</a></div>
+<div><h3 data-i18n="foot.legal">Legal</h3><a href="/privacy.html" data-i18n="foot.privacy">Privacy Policy</a><a href="/terms.html" data-i18n="foot.terms">Terms of Service</a><a href="/licenses.html" data-i18n="foot.licenses">Open-source licences</a><a href="/delete-account.html" data-i18n="foot.delete">Delete account</a></div>
 <div><h3 data-i18n="foot.download">Download</h3><span class="foot-soon">Android (Google Play)<small data-i18n="soon">Coming soon</small></span><span class="foot-soon">iOS (App Store)<small data-i18n="soon">Coming soon</small></span></div>
 </nav>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="/assets/site.js?v=79079657"></script>
 </body>
 </html>
