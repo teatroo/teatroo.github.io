@@ -24,6 +24,7 @@ img { max-width: 100%; height: auto; }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad); }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: 8px 14px; z-index: 300; }
 .skip:focus { left: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
 /* header */
@@ -166,6 +167,13 @@ details .ans p { margin: 0 0 16px; }
 .foot .small { color: var(--soft); font-size: 14px; margin: 12px 0 0; }
 
 /* password page (reset-password.html) */
+/* page not found (404.html) */
+.nf { text-align: center; }
+.nf .wrap { display: flex; flex-direction: column; align-items: center; }
+.nf img { width: 96px; height: 96px; border-radius: 50%; margin-bottom: 28px; }
+.nf .rule-accent { margin-left: auto; margin-right: auto; }
+.nf .btn { display: inline-block; margin-top: 30px; font-size: 16px; font-weight: 700; padding: 13px 26px; color: var(--accent-ink); background: var(--wine); border-radius: 8px; text-decoration: none; }
+
 .pwform { max-width: 26em; margin-top: 18px; }
 .pwform label { display: block; margin: 18px 0 6px; font-weight: 600; font-size: 15px; }
 .pwform input { width: 100%; font: inherit; font-size: 18px; padding: 12px 14px; color: var(--ink); background: var(--card); border: 1px solid var(--rule); border-radius: 8px; }

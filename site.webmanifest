@@ -1,0 +1,22 @@
+{
+ "name": "Teatroo",
+ "short_name": "Teatroo",
+ "description": "Opera, ballet and theatre: what is on and what you have seen.",
+ "lang": "en",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0d0d0d",
+ "theme_color": "#0d0d0d",
+ "icons": [
+  {
+   "src": "/assets/img/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/img/logo-360.png",
+   "sizes": "360x360",
+   "type": "image/png"
+  }
+ ]
+}
