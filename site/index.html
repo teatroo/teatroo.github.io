@@ -14,7 +14,8 @@
 <link rel="alternate" hreflang="fr" href="https://teatroo.app/fr/">
 <link rel="alternate" hreflang="ru" href="https://teatroo.app/ru/">
 <link rel="alternate" hreflang="x-default" href="https://teatroo.app/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Teatroo", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Android", "url": "https://teatroo.app/", "inLanguage": "en", "description": "Find opera, ballet and theatre performances near you, rate what you have seen and keep a watchlist of what you want to see. 2,880 opera, ballet and theatre works, 3,320 theatres and halls, 38 countries.", "dateModified": "2026-12-24", "publisher": {"@type": "Organization", "name": "NJ Labs"}}</script>
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://teatroo.app/#organization", "name": "Teatroo", "url": "https://teatroo.app/", "logo": "https://teatroo.app/assets/img/logo-360.png", "email": "contact@teatroo.app", "parentOrganization": {"@type": "Organization", "name": "NJ Labs"}}, {"@type": "WebSite", "@id": "https://teatroo.app/#website", "name": "Teatroo", "url": "https://teatroo.app/", "inLanguage": "en", "publisher": {"@id": "https://teatroo.app/#organization"}}, {"@type": "SoftwareApplication", "name": "Teatroo", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Android", "url": "https://teatroo.app/", "inLanguage": "en", "description": "Find opera, ballet and theatre performances near you, rate what you have seen and keep a watchlist of what you want to see. 2,880 opera, ballet and theatre works, 3,320 theatres and halls, 38 countries.", "dateModified": "2026-12-24", "publisher": {"@id": "https://teatroo.app/#organization"}}]}</script>
 <meta property="og:site_name" content="Teatroo">
 <meta property="og:title" content="Teatroo: your pocket guide to opera, ballet and theatre">
 <meta property="og:description" content="Find opera, ballet and theatre performances near you, rate what you have seen and keep a watchlist of what you want to see. 2,880 opera, ballet and theatre works, 3,320 theatres and halls, 38 countries.">
@@ -29,8 +30,8 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/notoserif-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/notoserif-bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=7040298a">
-<script>(function(){var d=document.documentElement,t=null,l=null,s=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang');s=sessionStorage.getItem('teatroo-url-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');d.classList.add('js');if(L.indexOf(l)<0){l=null;var n=navigator.languages||[navigator.language||'en'];var b='en';for(var i=0;i<n.length;i++){var c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>=0){b=c;break}}}var w=l||b;var r=d.getAttribute('data-route');if(r!==null){if(d.lang==='en'&&w!=='en'&&!/[?&]lang=en(&|$)/.test(location.search))location.replace('/'+w+'/'+r+location.search+location.hash);return}if(d.hasAttribute('data-lang-off'))return;if(L.indexOf(s)>=0)w=s;d.setAttribute('data-ui-lang',w);if(w!=='en'){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
+<link rel="stylesheet" href="/assets/style.css?v=31cf3655">
+<script>(function(){var d=document.documentElement,t=null,l=null,s=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang');s=sessionStorage.getItem('teatroo-url-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');d.classList.add('js');var b=String(navigator.languages&&navigator.languages[0]||navigator.language||'en').slice(0,2).toLowerCase();if(L.indexOf(b)<0)b='en';if(L.indexOf(l)<0)l=null;var w=l||b;var r=d.getAttribute('data-route');if(r!==null){if(d.lang==='en'&&w!=='en'&&!/[?&]lang=en(&|$)/.test(location.search))location.replace('/'+w+'/'+r+location.search+location.hash);return}if(d.hasAttribute('data-lang-off'))return;if(L.indexOf(s)>=0)w=s;d.setAttribute('data-ui-lang',w);if(w!=='en'){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
 </head>
 <body data-page="index">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -54,7 +55,7 @@
 <section class="hero"><div class="wrap">
 <div class="hero-text">
 <p class="kicker" data-i18n="hero.kicker">The app for the stage</p>
-<h1 data-i18n="hero.title">Your pocket guide to opera, ballet and theatre</h1>
+<h1><span class="sr-only">Teatroo: </span><span data-i18n="hero.title">Your pocket guide to opera, ballet and theatre</span></h1>
 <hr class="rule-accent">
 <p class="lead" data-i18n="hero.lead">Find performances near you, rate what you have seen and keep a watchlist of what you want to see.</p>
 <div class="badges">
@@ -150,7 +151,7 @@
 </div>
 <p class="soon-note" data-i18n="soonNote">Coming soon to Google Play and the App Store.</p>
 </div></section>
-<script src="/assets/carousel.js?v=7040298a"></script>
+<script src="/assets/carousel.js?v=31cf3655"></script>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="foot-brand"><a class="brand notranslate" translate="no" href="/"><img src="/assets/img/logo-96.png" width="34" height="34" alt="">TEATROO</a><p class="small">&copy; <span data-year>2026</span> NJ Labs &middot; Less noise. More use.</p>
@@ -161,7 +162,7 @@
 <div><h3 data-i18n="foot.download">Download</h3><span class="foot-soon">Android (Google Play)<small data-i18n="soon">Coming soon</small></span><span class="foot-soon">iOS (App Store)<small data-i18n="soon">Coming soon</small></span></div>
 </nav>
 </div></footer>
-<script src="/assets/site.js?v=7040298a"></script>
+<script src="/assets/site.js?v=31cf3655"></script>
 <script src="/assets/stats.js?v=5c04bc56" defer></script>
 </body>
 </html>

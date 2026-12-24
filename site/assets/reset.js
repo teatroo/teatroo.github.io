@@ -110,9 +110,10 @@
     }
   };
 
-  /** The language of the page: the phone's browser first (the language of the person), then the language of the e-mail, then English. */
+  /** The language of the page: the FIRST language of the phone's browser (the language of the person), then the language of the e-mail, then English.
+      A second language of the browser is never used: a Dutch speaker with French further down the list is not sent to French (owner 2026-12-24). */
   function pickLanguage(browserLanguages, linkLanguage) {
-    var list = (browserLanguages || []).concat(linkLanguage ? [linkLanguage] : []);
+    var list = (browserLanguages || []).slice(0, 1).concat(linkLanguage ? [linkLanguage] : []);
     for (var i = 0; i < list.length; i++) {
       var primary = String(list[i] || '').toLowerCase().split(/[-_]/)[0];
       if (LANGS.indexOf(primary) >= 0) return primary;
