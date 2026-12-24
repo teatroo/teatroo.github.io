@@ -1,7 +1,8 @@
 /* Teatroo: the page that opens from the link in the e-mails of the account (new password, confirm e-mail).
    It talks only to our own account mail service (the address is in reset-config.js, generated from website_src/site_settings.json): no key is
    published on the page, no other script, no cookies, no statistics. The service passes the code and the new password to Google; nothing is
-   stored. The one-time code is read from the address and removed from it at once. Texts: 6 languages, set with textContent only. */
+   stored. The one-time code is read from the address and removed from it at once. Texts: 6 languages, set with textContent only. The language menu of
+   the site changes them on the page (assets/site.js calls relang): the code stays in memory, the page is not loaded again. */
 (function (root) {
   'use strict';
 
@@ -189,20 +190,36 @@
     var lang = pickLanguage(env.languages, params.lang);
     var t = T[lang];
     function el(id) { return doc.getElementById(id); }
-    function say(text) { el('r-msg').textContent = text; el('r-msg').hidden = false; }
-    function showError(key) { say(t[key] || t.err_other); el('r-form').hidden = true; }
-    if (doc.documentElement) doc.documentElement.lang = lang;
+    var shown = { msg: '', err: '', btn: 'button', email: null };   // the keys of the texts on the page, so another language can write them again
+    function say(key) { shown.msg = key; el('r-msg').textContent = t[key] || t.err_other; el('r-msg').hidden = false; }
+    function showError(key) { say(key); el('r-form').hidden = true; }
+    function fail(key) { shown.err = key; el('r-err').textContent = t[key] || t.err_other; el('r-err').hidden = false; }
+    function button(key) { shown.btn = key; el('r-btn').textContent = t[key]; }
+    function accountLine() {
+      var parts = t.for_account.split('%s');
+      el('r-for').textContent = parts[0] + shown.email + (parts[1] || '');
+    }
     if (env.clearUrl) env.clearUrl();   // the one-time code must not stay in the address bar or in the history
 
     var reset = params.mode === 'resetPassword';
     var verify = params.mode === 'verifyEmail';
-    var title = reset ? t.title_reset : verify ? t.title_verify : t.kicker;
-    el('r-kicker').textContent = t.kicker;
-    el('r-title').textContent = title;
-    doc.title = title + ': Teatroo';
-    el('r-l1').textContent = t.l1; el('r-l2').textContent = t.l2; el('r-rules').textContent = t.rules; el('r-btn').textContent = t.button;
-    wireEye(doc, t, 'r-pw'); wireEye(doc, t, 'r-pw2');
-    say(t.loading);
+    function write(code) {
+      lang = code;
+      t = T[lang];
+      if (doc.documentElement) doc.documentElement.lang = lang;
+      var title = reset ? t.title_reset : verify ? t.title_verify : t.kicker;
+      el('r-kicker').textContent = t.kicker;
+      el('r-title').textContent = title;
+      doc.title = title + ': Teatroo';
+      el('r-l1').textContent = t.l1; el('r-l2').textContent = t.l2; el('r-rules').textContent = t.rules; button(shown.btn);
+      wireEye(doc, t, 'r-pw'); wireEye(doc, t, 'r-pw2');
+      if (shown.msg) el('r-msg').textContent = t[shown.msg] || t.err_other;
+      if (shown.err) el('r-err').textContent = t[shown.err] || t.err_other;
+      if (shown.email !== null) accountLine();
+    }
+    write(lang);
+    api.relang = function (code) { if (LANGS.indexOf(code) >= 0) write(code); };
+    say('loading');
 
     if (!reset && !verify) return showError('err_unsupported');
     if (!params.oobCode) return showError(verify ? verifyKey('err_invalid') : 'err_invalid');
@@ -210,30 +227,30 @@
 
     if (verify) {
       return post(env.fetch, env.api, '/v1/verify-email', { oobCode: params.oobCode }).then(function () {
-        say(t.done_verify);
+        say('done_verify');
       }, function (e) { showError(verifyKey(errorKey(e && e.code))); });
     }
 
     return post(env.fetch, env.api, '/v1/check', { oobCode: params.oobCode }).then(function (info) {
-      var parts = t.for_account.split('%s');
-      el('r-for').textContent = parts[0] + (info && info.email ? info.email : '') + (parts[1] || '');
+      shown.email = info && info.email ? info.email : '';
+      accountLine();
       el('r-msg').hidden = true;
       el('r-form').hidden = false;
       el('r-form').onsubmit = function (ev) {
         if (ev && ev.preventDefault) ev.preventDefault();
         var pw = el('r-pw').value, pw2 = el('r-pw2').value, err = el('r-err');
-        err.hidden = true;
-        if (!passwordIsStrong(pw)) { err.textContent = t.rules; err.hidden = false; return false; }
-        if (pw !== pw2) { err.textContent = t.mismatch; err.hidden = false; return false; }
-        el('r-btn').disabled = true; el('r-btn').textContent = t.saving;
+        err.hidden = true; shown.err = '';
+        if (!passwordIsStrong(pw)) { fail('rules'); return false; }
+        if (pw !== pw2) { fail('mismatch'); return false; }
+        el('r-btn').disabled = true; button('saving');
         post(env.fetch, env.api, '/v1/confirm', { oobCode: params.oobCode, newPassword: pw }).then(function () {
           el('r-form').hidden = true;
-          say(t.done_reset);
+          say('done_reset');
         }, function (e) {
-          el('r-btn').disabled = false; el('r-btn').textContent = t.button;
+          el('r-btn').disabled = false; button('button');
           var k = errorKey(e && e.code);
           if (k === 'err_invalid' || k === 'err_expired') return showError(k);
-          err.textContent = t[k] || t.err_other; err.hidden = false;
+          fail(k);
         });
         return false;
       };

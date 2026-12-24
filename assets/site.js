@@ -1,20 +1,22 @@
 /* Theme (dark/light), language and the footer year. No cookies, no tracking: the choices stay in the browser (localStorage; sessionStorage only
-   remembers the language of the last page seen, for the pages that have one address).
-   The home page and the FAQ have a static page per language (/, /de/, ... and /faq.html, /de/faq/, ...): the address says the language and a choice
-   in the menu goes to the other address. The contact and legal pages have one address and are translated here, from the generated files
-   assets/i18n/<lang>.js. Where a visitor of the English address is sent on to is decided by the inline script in the head. */
+   remembers the language of the last page seen).
+   Every page but the password page has a static page per language (/, /de/, ...; /faq.html, /de/faq/, ...; /privacy.html, /de/privacy/, ...): the
+   address says the language and a choice in the menu goes to the other address. The password page has one address: assets/reset.js writes its text, and
+   its header and footer are translated here from the generated files assets/i18n/<lang>.js. Where a visitor of the English address is sent on to is
+   decided by the inline script in the head. */
 (function () {
   var root = document.documentElement;
   var LANGS = ['en', 'de', 'it', 'es', 'fr', 'ru'];
   /* the build's ?v= of this script, given on to the dictionaries (tools/site/build_site.py) */
   var version = ((document.currentScript && document.currentScript.src) || '').split('?')[1];
-  var route = root.getAttribute('data-route');   // null: one address; '' (home) or 'faq/': an address per language
-  var translated = route === null && !root.hasAttribute('data-lang-off');   // the password page speaks for itself (assets/reset.js)
+  var route = root.getAttribute('data-route');   // null: one address (the password page); '' (home), 'faq/', 'privacy/' ...: an address per language
+  var ownText = root.hasAttribute('data-lang-off');   // the password page: assets/reset.js writes its text in its own language
+  var translated = route === null && !ownText;
 
   function all(selector) { return Array.prototype.slice.call(document.querySelectorAll(selector)); }
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
   function remember(lang) { try { sessionStorage.setItem('teatroo-url-lang', lang); } catch (e) {} }
-  function address(lang, page) { return lang === 'en' ? (page ? '/faq.html' : '/') : '/' + lang + '/' + page; }
+  function address(lang, page) { return lang === 'en' ? (page ? '/' + page.slice(0, -1) + '.html' : '/') : '/' + lang + '/' + page; }
 
   /* theme */
   function labelTheme() {
@@ -30,12 +32,12 @@
     });
   });
 
-  /* pages with one address: the links to the home page and the FAQ follow the language shown */
+  /* a page with one address: its links to the other pages follow the language shown */
   function relink(lang) {
     all('a[href]').forEach(function (a) {
       if (a.teatrooHref === undefined) a.teatrooHref = a.getAttribute('href');
-      var m = /^\/(faq\.html)?(#.*)?$/.exec(a.teatrooHref);
-      if (m) a.setAttribute('href', address(lang, m[1] ? 'faq/' : '') + (m[2] || ''));
+      var m = /^\/(?:(faq|privacy|terms|licenses|delete-account|contact)\.html)?(#.*)?$/.exec(a.teatrooHref);
+      if (m) a.setAttribute('href', address(lang, m[1] ? m[1] + '/' : '') + (m[2] || ''));
     });
   }
 
@@ -90,6 +92,14 @@
     var first = root.getAttribute('data-ui-lang');
     show(LANGS.indexOf(first) >= 0 ? first : 'en');
   }
+  /* the password page: header and footer in the language reset.js has chosen, unless the visitor picked a language in the menu before */
+  if (ownText) {
+    var picked = null;
+    try { picked = localStorage.getItem('teatroo-lang'); } catch (e) {}
+    var lang = LANGS.indexOf(picked) >= 0 ? picked : root.lang;
+    if (lang !== root.lang && window.TeatrooReset && window.TeatrooReset.relang) window.TeatrooReset.relang(lang);
+    if (LANGS.indexOf(lang) >= 0) show(lang);
+  }
   labelTheme();
 
   /* language menu */
@@ -112,7 +122,10 @@
       store('teatroo-lang', lang);
       remember(lang);
       if (route !== null) { if (lang !== root.lang) location.assign(address(lang, route) + location.hash); }
-      else if (translated) show(lang);
+      else {
+        show(lang);
+        if (ownText && window.TeatrooReset && window.TeatrooReset.relang) window.TeatrooReset.relang(lang);
+      }
     });
   });
   document.addEventListener('click', closeMenus);
