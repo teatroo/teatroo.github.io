@@ -1,0 +1,53 @@
+/* The page teatroo.app/e/<code> (one performance): the colours of the app, light and dark by the setting of the phone. No script on this page. */
+@font-face { font-family: "Noto Serif"; font-weight: 400; font-display: swap; src: url("fonts/notoserif-regular.woff") format("woff"); }
+@font-face { font-family: "Noto Serif"; font-weight: 700; font-display: swap; src: url("fonts/notoserif-bold.woff") format("woff"); }
+
+:root {
+  --bg: #f0ede8; --ink: #000000; --soft: #3c4048; --rule: #d6d0c4; --card: #ffffff;
+  --buy: #d8153a; --gold: #e0ae2b; --soon: #7d5f1f;
+  --opera-bg: rgba(186, 12, 36, .30); --opera-line: rgba(186, 12, 36, .80); --opera-ink: #ba0c24;
+  --ballet-bg: rgba(139, 122, 184, .32); --ballet-line: rgba(139, 122, 184, .85); --ballet-ink: #3a2f5b;
+  --theatre-bg: rgba(224, 174, 43, .34); --theatre-line: rgba(224, 174, 43, .85); --theatre-ink: #6b4b00;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #181a1b; --ink: #ffffff; --soft: #c7cbcf; --rule: #3e4041; --card: #242627;
+    --buy: #c71335; --soon: #e0ae2b;
+    --opera-bg: rgba(199, 19, 53, .38); --opera-line: rgba(199, 19, 53, .85); --opera-ink: #ffb4ba;
+    --ballet-bg: rgba(74, 63, 107, .60); --ballet-ink: #d6cef0;
+    --theatre-ink: #f2c14e; --theatre-line: rgba(224, 174, 43, .90);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: 480px; background: var(--bg); color: var(--ink); font-family: "Noto Serif", Georgia, serif; font-size: 16px; line-height: 1.45; }
+a { color: inherit; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .1em; }
+.brand img { border-radius: 50%; }
+.lang { position: relative; }
+.lang summary { list-style: none; cursor: pointer; border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang nav { position: absolute; right: 0; top: 42px; z-index: 2; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; padding: 8px; min-width: 140px; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; }
+.lang nav a { text-align: center; text-decoration: none; padding: 10px; border-radius: 8px; font-size: 14px; font-weight: 700; }
+.lang nav a[aria-current="true"] { background: var(--buy); color: #ffffff; }
+figure { margin: 0; }
+.poster { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: cover; }
+figcaption { padding: 6px 20px 0; font-size: 11px; color: var(--soft); }
+.info { padding: 20px 20px 40px; text-align: center; }
+.genre { display: inline-block; margin: 0 0 12px; padding: 4px 12px; border: 1px solid; border-radius: 6px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.genre.opera { background: var(--opera-bg); border-color: var(--opera-line); color: var(--opera-ink); }
+.genre.ballet { background: var(--ballet-bg); border-color: var(--ballet-line); color: var(--ballet-ink); }
+.genre.theatre { background: var(--theatre-bg); border-color: var(--theatre-line); color: var(--theatre-ink); }
+h1 { margin: 0 0 10px; font-size: 24px; line-height: 1.25; overflow-wrap: break-word; text-wrap: balance; }
+.venue { margin: 0 0 4px; font-size: 17px; color: var(--soft); }
+.when { margin: 0 0 22px; font-size: 17px; font-weight: 700; }
+.buy, .open { display: block; text-decoration: none; border-radius: 14px; font-weight: 700; }
+.buy { background: var(--buy); color: #ffffff; padding: 18px; font-size: 20px; }
+.sold { margin: 10px 0 0; font-size: 13.5px; color: var(--soft); }
+.open { margin-top: 18px; padding: 15px; border: 2px solid var(--gold); font-size: 17px; }
+.soon { margin: 12px 0 0; font-size: 14px; font-weight: 700; color: var(--soon); }
+.message { padding-top: 48px; }
+.message p { color: var(--soft); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
