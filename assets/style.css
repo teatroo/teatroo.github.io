@@ -172,6 +172,7 @@ details .ans p { margin: 0 0 16px; }
 .nf .wrap { display: flex; flex-direction: column; align-items: center; }
 .nf img { width: 96px; height: 96px; border-radius: 50%; margin-bottom: 28px; }
 .nf .rule-accent { margin-left: auto; margin-right: auto; }
+.nf .lead { text-wrap: balance; }
 .nf .btn { display: inline-block; margin-top: 30px; font-size: 16px; font-weight: 700; padding: 13px 26px; color: var(--accent-ink); background: var(--wine); border-radius: 8px; text-decoration: none; }
 
 .pwform { max-width: 26em; margin-top: 18px; }
