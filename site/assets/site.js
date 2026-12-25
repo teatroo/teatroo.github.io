@@ -1,6 +1,6 @@
 /* Theme (dark/light), language and the footer year. No cookies, no tracking: the choices stay in the browser (localStorage; sessionStorage only
    remembers the language of the last page seen).
-   Every page but the password page has a static page per language (/, /de/, ...; /faq.html, /de/faq/, ...; /privacy.html, /de/privacy/, ...): the
+   Every page but the password page has a static page per language (/, /de/, ...; /faq, /de/faq/, ...; /privacy, /de/privacy/, ...): the
    address says the language and a choice in the menu goes to the other address. The password page has one address: assets/reset.js writes its text, and
    its header and footer are translated here from the generated files assets/i18n/<lang>.js. Where a visitor of the English address is sent on to is
    decided by the inline script in the head. */
@@ -16,7 +16,7 @@
   function all(selector) { return Array.prototype.slice.call(document.querySelectorAll(selector)); }
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
   function remember(lang) { try { sessionStorage.setItem('teatroo-url-lang', lang); } catch (e) {} }
-  function address(lang, page) { return lang === 'en' ? (page ? '/' + page.slice(0, -1) + '.html' : '/') : '/' + lang + '/' + page; }
+  function address(lang, page) { return lang === 'en' ? (page ? '/' + page.slice(0, -1) : '/') : '/' + lang + '/' + page; }
 
   /* theme */
   function labelTheme() {
@@ -36,7 +36,7 @@
   function relink(lang) {
     all('a[href]').forEach(function (a) {
       if (a.teatrooHref === undefined) a.teatrooHref = a.getAttribute('href');
-      var m = /^\/(?:(faq|privacy|terms|licenses|delete-account|contact)\.html)?(#.*)?$/.exec(a.teatrooHref);
+      var m = /^\/(?:(faq|privacy|terms|licenses|delete-account|contact))?(#.*)?$/.exec(a.teatrooHref);
       if (m) a.setAttribute('href', address(lang, m[1] ? m[1] + '/' : '') + (m[2] || ''));
     });
   }

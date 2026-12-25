@@ -230,15 +230,17 @@ export async function onRequest(context) {
   const genre = ["opera", "ballet", "theatre"].includes(event.genre) ? event.genre : null;
   const seller = SELLERS[event.src];
   const canonical = `${HOME}e/${code}`;
+  // the preview of a forwarded link: the poster, else the brand picture of the site in the language of the page, so a messenger always shows one
+  const preview = picture || `${HOME}assets/img/og${lang === "en" ? "" : "-" + lang}.jpg`;
   const head = `<title>${escape(title)} · Teatroo</title>
 <meta name="description" content="${escape([when, event.venue].filter(Boolean).join(" · "))}">
 <meta property="og:site_name" content="Teatroo">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${escape(shown)}">
 <meta property="og:description" content="${escape([when, event.venue].filter(Boolean).join(" · "))}">
-<meta property="og:url" content="${escape(canonical)}">${picture ? `
-<meta property="og:image" content="${escape(picture)}">
-<meta name="twitter:card" content="summary_large_image">` : ""}`;
+<meta property="og:url" content="${escape(canonical)}">
+<meta property="og:image" content="${escape(preview)}">
+<meta name="twitter:card" content="summary_large_image">`;
   const body = `${picture ? `<figure><img class="poster" src="${escape(picture)}" alt="">${event.imageCredit ? `<figcaption>${escape(event.imageCredit)}</figcaption>` : ""}</figure>` : ""}
 <section class="info">
 ${genre ? `<p class="genre ${genre}">${escape(t[genre])}</p>` : ""}
