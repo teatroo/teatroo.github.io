@@ -45,18 +45,18 @@
       err_unsupported: 'Эту ссылку здесь использовать нельзя.'
     },
     de: {
-      kicker: 'Dein Konto', title_reset: 'Neues Passwort', title_verify: 'E-Mail bestätigen', loading: 'Dein Link wird geprüft…',
-      for_account: 'Lege ein neues Passwort für Teatroo fest (%s). Es ist nicht das Passwort deines E-Mail-Kontos.', l1: 'Neues Passwort', l2: 'Passwort wiederholen',
+      kicker: 'Ihr Konto', title_reset: 'Neues Passwort', title_verify: 'E-Mail bestätigen', loading: 'Ihr Link wird geprüft…',
+      for_account: 'Legen Sie ein neues Passwort für Teatroo fest (%s). Es ist nicht das Passwort Ihres E-Mail-Kontos.', l1: 'Neues Passwort', l2: 'Passwort wiederholen',
       rules: 'Mindestens 8 Zeichen, mit Großbuchstabe, Kleinbuchstabe und Ziffer.', mismatch: 'Die beiden Passwörter sind verschieden.',
       button: 'Passwort speichern', saving: 'Wird gespeichert…', pw_show: 'Passwort anzeigen', pw_hide: 'Passwort verbergen',
-      done_reset: 'Dein Passwort ist geändert. Öffne Teatroo und melde dich mit dem neuen Passwort an.',
-      done_verify: 'Deine E-Mail-Adresse ist bestätigt. Kehre zur App zurück und melde dich an.',
-      err_invalid_verify: 'Dieser Link ist ungültig oder wurde schon benutzt. Melde dich in der App mit deiner E-Mail an. Ist sie noch nicht bestätigt, tippe auf „E-Mail erneut senden“.',
-      err_expired_verify: 'Dieser Link ist abgelaufen. Melde dich in der App mit deiner E-Mail an und tippe auf „E-Mail erneut senden“.',
-      err_invalid: 'Dieser Link ist ungültig oder wurde schon benutzt. Fordere in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
-      err_expired: 'Dieser Link ist abgelaufen. Fordere in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
-      err_network: 'Keine Verbindung. Prüfe dein Internet und versuche es noch einmal.',
-      err_other: 'Etwas ist schiefgelaufen. Versuche es noch einmal oder fordere in der App einen neuen Link an.',
+      done_reset: 'Ihr Passwort wurde geändert. Öffnen Sie Teatroo und melden Sie sich mit dem neuen Passwort an.',
+      done_verify: 'Ihre E-Mail-Adresse ist bestätigt. Kehren Sie zur App zurück und melden Sie sich an.',
+      err_invalid_verify: 'Dieser Link ist ungültig oder wurde schon benutzt. Melden Sie sich in der App mit Ihrer E-Mail an. Ist sie noch nicht bestätigt, tippen Sie auf „E-Mail erneut senden“.',
+      err_expired_verify: 'Dieser Link ist abgelaufen. Melden Sie sich in der App mit Ihrer E-Mail an und tippen Sie auf „E-Mail erneut senden“.',
+      err_invalid: 'Dieser Link ist ungültig oder wurde schon benutzt. Fordern Sie in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
+      err_expired: 'Dieser Link ist abgelaufen. Fordern Sie in der App einen neuen an (Anmelden, dann Passwort vergessen?).',
+      err_network: 'Keine Verbindung. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.',
+      err_other: 'Etwas ist schiefgelaufen. Versuchen Sie es noch einmal oder fordern Sie in der App einen neuen Link an.',
       err_rate: 'Zu viele Versuche. Bitte warte ein paar Minuten und versuche es erneut.',
       err_unsupported: 'Dieser Link kann hier nicht verwendet werden.'
     },
@@ -71,54 +71,61 @@
       err_expired_verify: 'Ce lien a expiré. Dans l’application, connectez-vous avec votre e-mail et touchez « Renvoyer l’e-mail ».',
       err_invalid: 'Ce lien n’est pas valide ou a déjà été utilisé. Demandez-en un nouveau dans l’application (Connexion, puis Mot de passe oublié ?).',
       err_expired: 'Ce lien a expiré. Demandez-en un nouveau dans l’application (Connexion, puis Mot de passe oublié ?).',
-      err_network: 'Pas de connexion. Vérifiez votre internet et réessayez.',
+      err_network: 'Pas de connexion. Vérifiez votre connexion internet et réessayez.',
       err_other: 'Une erreur s’est produite. Réessayez ou demandez un nouveau lien dans l’application.',
       err_rate: 'Trop de tentatives. Patientez quelques minutes puis r\xe9essayez.',
       err_unsupported: 'Ce lien ne peut pas être utilisé ici.'
     },
     es: {
-      kicker: 'Tu cuenta', title_reset: 'Nueva contraseña', title_verify: 'Confirmar el e-mail', loading: 'Comprobando tu enlace…',
-      for_account: 'Crea una nueva contraseña para Teatroo (%s). No es la contraseña de tu correo.', l1: 'Nueva contraseña', l2: 'Repite la contraseña',
+      kicker: 'Su cuenta', title_reset: 'Nueva contraseña', title_verify: 'Confirmar el e-mail', loading: 'Comprobando su enlace…',
+      for_account: 'Cree una nueva contraseña para Teatroo (%s). No es la contraseña de su correo.', l1: 'Nueva contraseña', l2: 'Repita la contraseña',
       rules: 'Al menos 8 caracteres, con mayúscula, minúscula y un número.', mismatch: 'Las dos contraseñas son distintas.',
       button: 'Guardar contraseña', saving: 'Guardando…', pw_show: 'Mostrar contraseña', pw_hide: 'Ocultar contraseña',
-      done_reset: 'Tu contraseña ha cambiado. Abre Teatroo e inicia sesión con la nueva contraseña.',
-      done_verify: 'Tu dirección de e-mail está confirmada. Vuelve a la app e inicia sesión.',
-      err_invalid_verify: 'Este enlace no es válido o ya se ha usado. En la app, inicia sesión con tu correo. Si aún no está confirmado, pulsa «Enviar el correo otra vez».',
-      err_expired_verify: 'Este enlace ha caducado. En la app, inicia sesión con tu correo y pulsa «Enviar el correo otra vez».',
-      err_invalid: 'Este enlace no es válido o ya se ha usado. Pide uno nuevo en la app (Iniciar sesión y luego ¿Olvidaste la contraseña?).',
-      err_expired: 'Este enlace ha caducado. Pide uno nuevo en la app (Iniciar sesión y luego ¿Olvidaste la contraseña?).',
-      err_network: 'Sin conexión. Revisa tu internet e inténtalo de nuevo.',
-      err_other: 'Algo salió mal. Inténtalo de nuevo o pide un enlace nuevo en la app.',
-      err_rate: 'Demasiados intentos. Espera unos minutos e int\xe9ntalo de nuevo.',
+      done_reset: 'Su contraseña ha cambiado. Abra Teatroo e inicie sesión con la nueva contraseña.',
+      done_verify: 'Su dirección de e-mail está confirmada. Vuelva a la app e inicie sesión.',
+      err_invalid_verify: 'Este enlace no es válido o ya se ha usado. En la app, inicie sesión con su correo. Si aún no está confirmado, pulse «Enviar el correo otra vez».',
+      err_expired_verify: 'Este enlace ha caducado. En la app, inicie sesión con su correo y pulse «Enviar el correo otra vez».',
+      err_invalid: 'Este enlace no es válido o ya se ha usado. Pida uno nuevo en la app (Iniciar sesión y luego ¿Ha olvidado la contraseña?).',
+      err_expired: 'Este enlace ha caducado. Pida uno nuevo en la app (Iniciar sesión y luego ¿Ha olvidado la contraseña?).',
+      err_network: 'Sin conexión. Revise su conexión a internet e inténtelo de nuevo.',
+      err_other: 'Algo salió mal. Inténtelo de nuevo o pida un enlace nuevo en la app.',
+      err_rate: 'Demasiados intentos. Espere unos minutos e inténtelo de nuevo.',
       err_unsupported: 'Este enlace no se puede usar aquí.'
     },
     it: {
-      kicker: 'Il tuo account', title_reset: 'Nuova password', title_verify: 'Conferma l’e-mail', loading: 'Controllo del tuo link…',
-      for_account: 'Crea una nuova password per Teatroo (%s). Non è la password della tua posta.', l1: 'Nuova password', l2: 'Ripeti la password',
+      kicker: 'Il suo account', title_reset: 'Nuova password', title_verify: 'Conferma l’e-mail', loading: 'Controllo del suo link…',
+      for_account: 'Crei una nuova password per Teatroo (%s). Non è la password della sua posta.', l1: 'Nuova password', l2: 'Ripeta la password',
       rules: 'Almeno 8 caratteri, con maiuscola, minuscola e un numero.', mismatch: 'Le due password sono diverse.',
       button: 'Salva la password', saving: 'Salvataggio…', pw_show: 'Mostra password', pw_hide: 'Nascondi password',
-      done_reset: 'La tua password è cambiata. Apri Teatroo e accedi con la nuova password.',
-      done_verify: 'Il tuo indirizzo e-mail è confermato. Torna all’app e accedi.',
-      err_invalid_verify: 'Questo link non è valido o è già stato usato. Nell’app, accedi con la tua email. Se non è ancora confermata, tocca “Invia di nuovo l’email”.',
-      err_expired_verify: 'Questo link è scaduto. Nell’app, accedi con la tua email e tocca “Invia di nuovo l’email”.',
-      err_invalid: 'Questo link non è valido o è già stato usato. Chiedine uno nuovo nell’app (Accedi, poi Password dimenticata?).',
-      err_expired: 'Questo link è scaduto. Chiedine uno nuovo nell’app (Accedi, poi Password dimenticata?).',
-      err_network: 'Nessuna connessione. Controlla internet e riprova.',
-      err_other: 'Qualcosa è andato storto. Riprova o chiedi un nuovo link nell’app.',
-      err_rate: 'Troppi tentativi. Attendi qualche minuto e riprova.',
+      done_reset: 'La sua password è stata cambiata. Apra Teatroo e acceda con la nuova password.',
+      done_verify: 'Il suo indirizzo e-mail è confermato. Torni all’app e acceda.',
+      err_invalid_verify: 'Questo link non è valido o è già stato usato. Nell’app, acceda con la sua email. Se non è ancora confermata, tocchi “Invia di nuovo l’email”.',
+      err_expired_verify: 'Questo link è scaduto. Nell’app, acceda con la sua email e tocchi “Invia di nuovo l’email”.',
+      err_invalid: 'Questo link non è valido o è già stato usato. Ne richieda uno nuovo nell’app (Accedi, poi Password dimenticata?).',
+      err_expired: 'Questo link è scaduto. Ne richieda uno nuovo nell’app (Accedi, poi Password dimenticata?).',
+      err_network: 'Nessuna connessione. Controlli la connessione a internet e riprovi.',
+      err_other: 'Qualcosa è andato storto. Riprovi o richieda un nuovo link nell’app.',
+      err_rate: 'Troppi tentativi. Attenda qualche minuto e riprovi.',
       err_unsupported: 'Questo link non può essere usato qui.'
     }
   };
 
-  /** The language of the page: the FIRST language of the phone's browser (the language of the person), then the language of the e-mail, then English.
-      A second language of the browser is never used: a Dutch speaker with French further down the list is not sent to French (owner 2026-12-24). */
+  /** The language of the page: the language of the e-mail (?lang= of the link), else the FIRST language of the phone's browser, else English (owner 2026-12-25:
+      a Russian letter opens a Russian page). A second language of the browser is never used: a Dutch speaker with French further down the list is not sent to
+      French (owner 2026-12-24). */
   function pickLanguage(browserLanguages, linkLanguage) {
-    var list = (browserLanguages || []).slice(0, 1).concat(linkLanguage ? [linkLanguage] : []);
+    var list = [linkLanguage].concat((browserLanguages || []).slice(0, 1));
     for (var i = 0; i < list.length; i++) {
-      var primary = String(list[i] || '').toLowerCase().split(/[-_]/)[0];
-      if (LANGS.indexOf(primary) >= 0) return primary;
+      var primary = known(list[i]);
+      if (primary) return primary;
     }
     return 'en';
+  }
+
+  /** "de-AT" -> "de" when we have that language, else ''. */
+  function known(code) {
+    var primary = String(code || '').toLowerCase().split(/[-_]/)[0];
+    return LANGS.indexOf(primary) >= 0 ? primary : '';
   }
 
   function parseParams(search) {
@@ -189,6 +196,7 @@
     var doc = env.document;
     var params = parseParams(env.search);
     var lang = pickLanguage(env.languages, params.lang);
+    api.linkLang = known(params.lang);   // assets/site.js: a language of the link also beats the one chosen in the menu on an earlier visit
     var t = T[lang];
     function el(id) { return doc.getElementById(id); }
     var shown = { msg: '', err: '', btn: 'button', email: null };   // the keys of the texts on the page, so another language can write them again

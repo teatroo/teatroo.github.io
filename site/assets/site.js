@@ -92,10 +92,11 @@
     var first = root.getAttribute('data-ui-lang');
     show(LANGS.indexOf(first) >= 0 ? first : 'en');
   }
-  /* the password page: header and footer in the language reset.js has chosen, unless the visitor picked a language in the menu before */
+  /* the password page: header and footer in the language reset.js has chosen, unless the visitor picked a language in the menu before; a language named
+     by the link itself (the e-mail) beats both */
   if (ownText) {
     var picked = null;
-    try { picked = localStorage.getItem('teatroo-lang'); } catch (e) {}
+    try { if (!(window.TeatrooReset && window.TeatrooReset.linkLang)) picked = localStorage.getItem('teatroo-lang'); } catch (e) {}
     var lang = LANGS.indexOf(picked) >= 0 ? picked : root.lang;
     if (lang !== root.lang && window.TeatrooReset && window.TeatrooReset.relang) window.TeatrooReset.relang(lang);
     if (LANGS.indexOf(lang) >= 0) show(lang);
