@@ -33,6 +33,7 @@
 <script>(function(){var d=document.documentElement,t=null,l=null,s=null,L=['en','de','it','es','fr','ru'];try{t=localStorage.getItem('teatroo-theme');l=localStorage.getItem('teatroo-lang');s=sessionStorage.getItem('teatroo-url-lang')}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');d.classList.add('js');var b=String(navigator.languages&&navigator.languages[0]||navigator.language||'en').slice(0,2).toLowerCase();if(L.indexOf(b)<0)b='en';if(L.indexOf(l)<0)l=null;var w=l||b;var r=d.getAttribute('data-route');if(r!==null){if(d.lang==='en'&&w!=='en'&&!/[?&]lang=en(&|$)/.test(location.search))location.replace('/'+w+'/'+r+location.search+location.hash);return}if(d.hasAttribute('data-lang-off'))return;if(L.indexOf(s)>=0)w=s;d.setAttribute('data-ui-lang',w);if(w!=='en'){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}})();</script>
 </head>
 <body>
+<!--email_off--><!-- Cloudflare must not rewrite e-mail addresses -->
 <svg class="sprite" aria-hidden="true" focusable="false">
 <symbol id="flag-en" viewBox="0 0 60 40"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path fill="#c8102e" d="M0 0l30 20-1.48 2.22L-1.48 2.22zM30 20l30 20 1.48-2.22-30-20zM30 20L60 0l-1.48-2.22-30 20zM0 40l30-20 1.48 2.22-30 20z"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></symbol>
 <symbol id="flag-de" viewBox="0 0 60 40"><path fill="#000" d="M0 0h60v40H0z"/><path fill="#d00" d="M0 13.33h60V40H0z"/><path fill="#ffce00" d="M0 26.67h60V40H0z"/></symbol>
@@ -97,5 +98,6 @@
 </nav>
 </div></footer>
 <script src="/assets/site.js?v=5452b5e5"></script>
+<!--/email_off-->
 </body>
 </html>
