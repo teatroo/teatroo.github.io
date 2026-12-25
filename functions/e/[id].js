@@ -3,8 +3,9 @@
 // the ticket link are read from our own files of the night, so nobody can put a foreign address on the page. Nothing of the request is written into it but the
 // code, and only after it has passed the pattern.
 //
-// Money: the seller status is "non-trader", so the page opens the clean link of the shop ("cleanUrl"), never the partner link. commercialActive() is the one
-// place where the future switch of the edition is connected (a flag beside stats.json in our Storage); until then it answers false whatever is stored.
+// Money: the page opens the clean link of the shop ("cleanUrl") unless commercialActive() says true. That is the flag commercial.json beside stats.json in our
+// Storage, written only by tools/switch_edition.py (commercial = freemium AND trader); it changes without a rebuild of the site. No file, no answer in time,
+// an error or anything but the plain value true: false.
 
 export const STORAGE = "https://firebasestorage.googleapis.com/v0/b/teatroo-a0d8a-eu/o/";
 const HOME = "https://teatroo.app/";   // until the app is in the stores, "Open in Teatroo" leads here
@@ -52,9 +53,16 @@ const HEADERS = {
   Vary: "Accept-Language",
 };
 
-/** Is the site allowed to earn commission? Not while the seller is a non-trader. */
-export function commercialActive() {
-  return false;
+/** Is the site allowed to earn commission? Only when our own flag says exactly true; every doubt means no. */
+export async function commercialActive() {
+  try {
+    const stored = await fetch(`${STORAGE}commercial.json?alt=media`, { cf: { cacheTtl: 60, cacheEverything: true }, signal: AbortSignal.timeout(2000) });
+    if (!stored.ok) return false;
+    const flag = await stored.json();
+    return flag !== null && flag.commercial_active === true;
+  } catch (e) {
+    return false;
+  }
 }
 
 const escape = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -92,7 +100,7 @@ export function dateLine(date, time, lang) {
 }
 
 /** The clean link of the shop, or the partner link when the site may earn; nothing when the address is not one of our shops. */
-export function ticketLink(event, commercial = commercialActive()) {
+export function ticketLink(event, commercial = false) {
   const link = commercial ? event.url : event.cleanUrl;
   let u;
   try {
@@ -218,7 +226,7 @@ export async function onRequest(context) {
   const city = event.city ? await cityName(context, event.city, lang) : "";
   const when = [city, dateLine(event.date, event.time, lang)].filter(Boolean).join(" · ");
   const picture = [event.imageHi, event.image].find((src) => typeof src === "string" && src.startsWith("https://"));
-  const link = ticketLink(event);
+  const link = ticketLink(event, await commercialActive());
   const genre = ["opera", "ballet", "theatre"].includes(event.genre) ? event.genre : null;
   const seller = SELLERS[event.src];
   const canonical = `${HOME}e/${code}`;
