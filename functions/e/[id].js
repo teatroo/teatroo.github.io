@@ -12,13 +12,14 @@ const HOME = "https://teatroo.app/";   // until the app is in the stores, "Open 
 const LANGS = ["en", "de", "fr", "es", "it", "ru"];
 const LOCALE = { en: "en-GB", de: "de", fr: "fr", es: "es", it: "it", ru: "ru" };
 const COUNTRIES = "AT BA BE BG BY CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LT LU LV MC MK MT NL NO PL PT RO RS RU SE SI SK UA".split(" ");
-const PARTNER_FILE = { tl: "RU", oet: "AT", epl: "PL", eci: "ES", tix: "IS", bp: "LV" };
+const PARTNER_FILE = { tl: "RU", oet: "AT", epl: "PL", eci: "ES", tix: "IS", bp: "LV", oph: "HU", hnk: "HR", sof: "BG" };
 const SELLERS = {
   ticketmaster: "Ticketmaster", classictic: "Classictic", ticketland: "Ticketland", oeticket: "oeticket", el_corte_ingles: "El Corte Inglés",
   eventim_pl: "Eventim", tix_is: "Tix.is", bilesu_paradize: "Biļešu Paradīze",
+  opera_budapest: "Hungarian State Opera", hnk_zagreb: "HNK Zagreb", sofia_opera: "Sofia Opera",
 };
-const SHOPS = /(^|\.)(ticketmaster\.(com|co\.uk|[a-z]{2})|universe\.com|classictic\.com|oeticket\.com|elcorteingles\.es|eventim\.pl|tix\.is|bilesuparadize\.lv|ticketland\.ru)$/;
-const CODE = /^([a-z]{2})-((?:tm|ct)_[A-Za-z0-9_-]{1,60}|pe_(tl|oet|epl|eci|tix|bp)_[A-Za-z0-9_-]{1,80})$/;
+const SHOPS = /(^|\.)(ticketmaster\.(com|co\.uk|[a-z]{2})|universe\.com|classictic\.com|oeticket\.com|elcorteingles\.es|eventim\.pl|tix\.is|bilesuparadize\.lv|ticketland\.ru|opera\.hu|hnk\.hr|operasofia\.bg)$/;
+const CODE = /^([a-z]{2})-((?:tm|ct)_[A-Za-z0-9_-]{1,60}|pe_(tl|oet|epl|eci|tix|bp|oph|hnk|sof)_[A-Za-z0-9_-]{1,80})$/;
 
 const TEXT = {
   en: { buy: "Buy tickets", sold: "Tickets are sold by %s. Teatroo does not charge any markup.", open: "Open in Teatroo", soon: "Coming soon to Google Play and the App Store",
